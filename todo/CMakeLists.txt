@@ -61,19 +61,21 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Windows")
 endif()
 
 # Adds a plugin target.
-set(TREMOLO_PLUGIN_NAME "TODO: set your plugin name")
+set(TREMOLO_PLUGIN_NAME "Amazing Tremolo Plugin")
 juce_add_plugin(
   TremoloCoursePlugin
   PRODUCT_NAME
     ${TREMOLO_PLUGIN_NAME}
   VERSION
-    # TODO: add version
+    0.0.0
   COMPANY_NAME
-    # TODO: add company
+    "Mitchell Taylor"
+  BUNDLE_ID
+    com.mitchelltaylor.amazingtremolo
   PLUGIN_MANUFACTURER_CODE
-    # TODO: add plugin manufacturer code
+    Mtay
   PLUGIN_CODE
-    # TODO: add plugin code
+    Atrp
   FORMATS
     Standalone
     AU
